@@ -87,8 +87,8 @@ func mailBodyFuncMap() template.FuncMap {
 		"JsonUtils":   NewJsonUtils,
 
 		// time / number / format
-		"ShortSha": base.ShortSha,
-		"FileSize": base.FileSize,
+		"ShortSha":    base.ShortSha,
+		"FormatBytes": util.FormatBytes,
 
 		// setting
 		"AppName": func() string {

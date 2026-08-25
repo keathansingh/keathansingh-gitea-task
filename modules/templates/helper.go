@@ -56,10 +56,10 @@ func newFuncMapWebPage() template.FuncMap {
 
 		// -----------------------------------------------------------------
 		// time / number / format
-		"ShortSha": base.ShortSha,
-		"FileSize": base.FileSize,
-		"CountFmt": countFmt,
-		"Sec2Hour": util.SecToHours,
+		"ShortSha":    base.ShortSha,
+		"FormatBytes": util.FormatBytes,
+		"CountFmt":    countFmt,
+		"Sec2Hour":    util.SecToHours,
 
 		"TimeEstimateString": timeEstimateString,
 
